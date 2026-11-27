@@ -127,25 +127,17 @@ read in time and should remain at zero.
   Breadboard and jumper wires         Used for the circuit connections
   -----------------------------------------------------------------------
 
-### LM35DZ wiring
+### LM35DZ Wiring
 
-With the flat face of the TO-92 package facing you and the pins pointing
-down:
+With the flat face of the TO-92 package facing you and the pins pointing down:
 
-``` text
-       left        middle       right
-       +Vs          Vout         GND
-        |             |            |
-       5V            A0           GND
-                    Arduino
+- Left pin (+Vs): Arduino 5V
+- Middle pin (Vout): Arduino A0
+- Right pin (GND): Arduino GND
 
-100 nF capacitor: one leg to 5V, the other to GND, close to the sensor.
-```
+Connect a 100 nF ceramic capacitor between 5V and GND, close to the sensor.
 
-If the sensor becomes hot immediately after connecting USB power,
-disconnect it and check the pin orientation and wiring before powering
-it again.
-
+If the sensor becomes hot immediately after connecting USB power, disconnect it and check the wiring.
 ## Build and run
 
 1.  Connect the circuit as shown above.
@@ -259,7 +251,3 @@ ti-thermo-daq/
 ├── run2.csv
 └── README.md
 ```
-
-The CSV recording is included in the structure above as an example of a
-local experiment file; include it in the public repository only if you
-want to publish the raw measurement data.
